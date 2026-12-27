@@ -1,6 +1,6 @@
 # Tanya Language Academy — personal learning pilot
 
-Five language pathways backed by the V2 curriculum inventory (792 lesson briefs). Ten original pilot lessons (two per language) are available; the rest of the roadmap is clearly marked planned. Draft language content and device speech require independent review. No claim of official exam readiness or job placement.
+Five language pathways backed by the V2 curriculum inventory (792 lesson briefs). Thirty-five original starter lessons (seven per language) are available; the rest of the roadmap is clearly marked planned. Draft language content and device speech require independent review. No claim of official exam readiness or job placement.
 
 ## Run locally
 Node 24: `npm ci`, `npm test`, `npm run dev`. The local dev server has a no-cloud demo; production requires sign-in. `npm run build` creates a static build with relative assets.

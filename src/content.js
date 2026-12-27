@@ -1,3 +1,4 @@
+import {starter} from './starter.js';
 export const meta={
  JA:{name:'Japanese',native:'日本語',flag:'🇯🇵',locale:'ja-JP',path:'Foundation → N5–N1',accent:'#df7966'},
  DE:{name:'German',native:'Deutsch',flag:'🇩🇪',locale:'de-DE',path:'Foundation → A1–C2',accent:'#b89539'},
@@ -28,8 +29,22 @@ export const lessons={
  L('AR-FOUNDATION-U01-L1','Letters: first patterns','Recognise four Arabic letters in isolated form.','Arabic runs right to left. Letters change shape in joined words. These are isolated letter forms; dots distinguish several letters.',[['ا','alif','letter often associated with long aa'],['ب','baa','one dot below; b'],['ت','taa','two dots above; t'],['ث','thaa','three dots above; th as in thin']],['Reading a practice label','Looking at a name card','Listening to a letter name','Finding a letter on a keyboard','Writing isolated letters']),
  L('AR-A1-U01-L1','Introduce yourself (MSA)','Greet someone and introduce yourself in Modern Standard Arabic.','اسمي means my name. The expression تشرفنا is a polite greeting. Gulf dialect forms will be a separately labelled extension.',[['مرحبًا','Hello','marḥaban'],['اسمي تانيا','My name is Tanya','ismī Tānyā'],['ما اسمك؟','What is your name?','mā ismuka (man) / ismuki (woman)'],['تشرفنا','Nice to meet you','tasharrafnā']],['Meeting a teacher','At a reception','Meeting a coworker','Greeting a new neighbour','Writing an introduction']),
  ]};
+// Preserve lesson IDs so existing progress remains valid. Put foundation work before introductions.
+for (const lang of Object.keys(lessons)) {
+  lessons[lang].push(...starter[lang].map(row=>L(...row)));
+  lessons[lang].sort((a,b)=>Number(!a.id.includes('FOUNDATION'))-Number(!b.id.includes('FOUNDATION'))||a.id.localeCompare(b.id));
+}
 export const intervals=[1,3,7,14,30,60,90];
 export function normalise(s){return s.normalize('NFC').toLocaleLowerCase().replace(/[\s\p{P}\u064B-\u065F\u0670]/gu,'');}
-export function matchAnswer(value,item,language){return normalise(value)===normalise(item.target) || (language==='FR'&&item.target==='Enchantée'&&normalise(value)==='enchanté');}
-export function question(lesson,mode,variant=0){let i=(variant+['recognition','recall','listening','speaking','writing','review'].indexOf(mode)+1)%lesson.items.length;return {item:lesson.items[i],choices:lesson.items.slice().sort((a,b)=>a.target.localeCompare(b.target)).map(a=>mode==='recognition'?a.meaning:a.target),context:lesson.contexts[(variant+['recognition','recall','listening','speaking','writing','review'].indexOf(mode))%lesson.contexts.length]};}
+export function matchAnswer(value,item,language){return (language==='AR' && /^[\p{Script=Arabic}\u064B-\u065F]{1,3}$/u.test(item.target) && /[\u064B-\u065F]/u.test(item.target) ? value.trim().normalize('NFC')===item.target.normalize('NFC') : normalise(value)===normalise(item.target)) || (language==='FR'&&item.target==='Enchantée'&&normalise(value)==='enchanté');}
+export function question(lesson,mode,variant=0){
+ const modes=['recognition','recall','listening','speaking','writing','review'];
+ const offset=modes.indexOf(mode);
+ const i=(variant+offset+1)%lesson.items.length;
+ const item=lesson.items[i], correct=mode==='recognition'?item.meaning:item.target;
+ const distractors=[...new Set(lesson.items.map(a=>mode==='recognition'?a.meaning:a.target))].filter(a=>a!==correct);
+ const selected=[correct,...distractors.map((_,j)=>distractors[(j+variant)%distractors.length]).slice(0,3)];
+ const rotate=(variant+offset+1)%selected.length;
+ return {item,choices:selected.map((_,j)=>selected[(j+rotate)%selected.length]),context:lesson.contexts[(variant+offset)%lesson.contexts.length]};
+}
 export function schedule(previous,correct,now=Date.now()){const repetitions=correct?Math.min(7,(previous?.repetitions??0)+1):0;return {repetitions,due_at:new Date(now+86400000*intervals[Math.max(0,repetitions-1)]).toISOString()};}
