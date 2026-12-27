@@ -20,7 +20,12 @@ Deno.serve(async(req:Request)=>{
  const body=await req.json();const language=languages[body.language];
  if(!language)return json({error:"Invalid language"},400);
  const reservation=await fetch(url+"/rest/v1/rpc/reserve_learning_voice",{method:"POST",headers:{apikey:secret,authorization:"Bearer "+secret,"Content-Type":"application/json"},body:JSON.stringify({p_user:user.id})});
- if(!reservation.ok)return json({error:"Daily allowance used or account not approved"},429);
+ if(!reservation.ok){
+  const detail=await reservation.json().catch(()=>({}));
+  if(detail.message==="Daily voice allowance used")return json({code:"DAILY_LIMIT",error:"You have used all three Academy voice sessions today. They reset at 5:30 AM IST (00:00 UTC)."},429);
+  if(detail.message==="Account not allowed")return json({code:"NOT_APPROVED",error:"This account is not approved for voice practice."},403);
+  return json({code:"RESERVATION_FAILED",error:"Voice session could not be reserved. Please try again."},503);
+ }
  const sid=await reservation.json();
  try {
  const ai=new GoogleGenAI({apiKey:key,httpOptions:{apiVersion:"v1beta"}});
@@ -30,7 +35,7 @@ Deno.serve(async(req:Request)=>{
  }catch{
  // Failed provisioning did not issue a usable credential; release this reservation.
  await fetch(url+"/rest/v1/learning_voice_sessions?id=eq."+encodeURIComponent(sid),{method:"DELETE",headers:{apikey:secret,authorization:"Bearer "+secret}});
- return json({error:"Gemini Live is unavailable. Check model eligibility and free-tier limits."},503);
+ return json({code:"GEMINI_UNAVAILABLE",error:"Gemini Live could not start. Check model eligibility or quota, or try again shortly."},503);
  }
  }catch{return json({error:"Unable to start voice safely"},500);}
 });
