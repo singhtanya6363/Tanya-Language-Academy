@@ -2,3 +2,5 @@
 .gate{max-width:1000px;padding:40px 20px;margin:0 auto}.gate .brand{margin-bottom:30px}.gateHero{min-height:460px}.gateHero .heroText{padding:40px}@media(max-width:660px){.gate{padding:24px 14px}.gateHero{min-height:0}.gateHero .heroText{padding:23px}}
 
 .unitActions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;max-width:65%}.unitActions button{text-align:left;white-space:normal}@media(max-width:600px){.unitActions{max-width:100%;justify-content:flex-start}}
+
+.revisionOption{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #ddd8c8}.revisionOption small{display:block;margin-top:3px;color:#62726c}.revisionOption button{flex-shrink:0}.revisionOption button:disabled{opacity:.45;cursor:not-allowed}@media(max-width:600px){.revisionOption{align-items:flex-start;flex-direction:column}}
