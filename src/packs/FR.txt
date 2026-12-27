@@ -1,0 +1,108 @@
+FOUNDATION-U01|French letter names are distinct from English; accents can change the sound or distinguish words.|Spelling a contact name
+é~e with acute accent
+è~e with grave accent
+ê~e with circumflex
+ç~c with cedilla
+J~letter J (zhi)
+G~letter G (zhe)
+H~letter H (ash)
+Y~letter Y (i grec)
+FOUNDATION-U02|French u and ou contrast; final written consonants are often silent, but not always.|Distinguishing words in conversation
+du~some (masculine)
+doux~soft (masculine)
+vu~seen
+vous~you (polite or plural)
+pain~bread
+lapin~rabbit
+beau~beautiful (masculine)
+bon~good (masculine)
+FOUNDATION-U03|Numbers and short signs are useful before full sentences. Read accents and gendered signs carefully.|Reading a station sign or ticket
+Gare~railway station
+Quai~platform
+Interdit~prohibited
+Attention~caution
+un~one
+deux~two
+trois~three
+quatre~four
+FOUNDATION-U04|Vous is formal or plural; a polite request can begin with pourriez-vous or pouvez-vous.|Clarifying a conversation
+Bonsoir~good evening
+Je ne comprends pas.~I do not understand.
+Pardon~sorry / pardon
+De rien~you are welcome
+Comment dit-on cela en français ?~How do you say that in French?
+Vous parlez anglais ?~Do you speak English? (polite)
+Un instant, s’il vous plaît.~One moment, please.
+À bientôt !~See you soon!
+A1-U01|Être describes identity; venir de describes origin; habiter à describes a city of residence.|Introducing yourself at work
+Je suis indienne.~I am Indian (female speaker).
+Je suis analyste.~I am an analyst.
+Je parle anglais.~I speak English.
+J’apprends le français.~I am learning French.
+Vous êtes d’où ?~Where are you from? (polite)
+Je viens de Goa.~I come from Goa.
+Je suis nouvelle ici.~I am new here (female speaker).
+Ravie de vous rencontrer.~Delighted to meet you (female speaker).
+A1-U02|Mon, ma and mes agree with the possessed noun. C’est identifies someone; il/elle est describes them.|Describing a family photo
+C’est mon père.~This is my father.
+C’est ma mère.~This is my mother.
+J’ai un frère.~I have a brother.
+J’ai une sœur.~I have a sister.
+Mes parents habitent à Goa.~My parents live in Goa.
+Elle est grande.~She is tall.
+Il est gentil.~He is kind.
+Nous habitons ensemble.~We live together.
+A1-U03|Regular -er verbs change endings; reflexive se lever uses me with je. Use à with clock times.|Talking about an ordinary day
+Je me lève à sept heures.~I get up at seven.
+Je prends le petit-déjeuner.~I have breakfast.
+Je travaille le matin.~I work in the morning.
+Je rentre à six heures.~I return home at six.
+Tu commences quand ?~When do you start? (informal)
+Nous déjeunons à midi.~We have lunch at noon.
+Je fais les courses.~I do the shopping.
+Le soir, j’étudie.~In the evening I study.
+A1-U04|Je voudrais is polite for ordering; du, de la and de l’ indicate an unspecified amount.|Ordering at a café
+Je voudrais un café.~I would like a coffee.
+Je prends une salade.~I’ll have a salad.
+Vous avez de l’eau ?~Do you have water? (polite)
+Ça coûte combien ?~How much does it cost?
+L’addition, s’il vous plaît.~The bill, please.
+Je peux payer par carte ?~Can I pay by card?
+C’est trop cher.~It is too expensive.
+Je ne mange pas de viande.~I do not eat meat.
+A1-U05|Où asks where. Formal imperatives include allez and tournez. À la and au indicate places.|Getting to a station
+Où est la gare ?~Where is the station?
+Allez tout droit.~Go straight ahead. (formal)
+Tournez à gauche.~Turn left. (formal)
+Un billet pour Lyon, s’il vous plaît.~One ticket to Lyon, please.
+À quelle heure part le train ?~At what time does the train leave?
+Le bus arrive à huit heures.~The bus arrives at eight.
+Je prends le métro.~I take the metro.
+C’est loin ?~Is it far?
+A1-U06|Il y a means there is/are; chez refers to someone's home or professional premises.|Discussing home and appointments
+Mon appartement est petit.~My apartment is small.
+Il y a deux chambres.~There are two bedrooms.
+La cuisine est à droite.~The kitchen is on the right.
+J’ai rendez-vous demain.~I have an appointment tomorrow.
+Je vais chez le médecin.~I am going to the doctor.
+Vous êtes libre lundi ?~Are you free on Monday? (polite)
+À quelle heure ?~At what time?
+Le rendez-vous est à dix heures.~The appointment is at ten.
+A1-U07|Aller plus infinitive expresses a near-future plan; on can mean we in conversation.|Inviting a friend
+Tu viens samedi ?~Are you coming on Saturday?
+On va au cinéma ?~Shall we go to the cinema?
+Je vais visiter Paris.~I am going to visit Paris.
+J’aime me promener.~I like walking.
+Bonne idée !~Good idea!
+Je ne peux pas venir.~I cannot come.
+On se retrouve à trois heures ?~Shall we meet at three?
+À demain !~See you tomorrow!
+A1-U08|Use vous at work until invited to use tu; devoir plus infinitive expresses obligation.|Starting a shift
+Je commence aujourd’hui.~I start today.
+Je dois travailler demain.~I have to work tomorrow.
+Où est le bureau ?~Where is the office?
+La réunion commence à neuf heures.~The meeting starts at nine.
+Pouvez-vous m’aider ?~Can you help me? (formal)
+Je suis en retard.~I am late.
+Je vous envoie un courriel.~I am sending you an email.
+Merci pour votre aide.~Thank you for your help.

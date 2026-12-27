@@ -1,0 +1,108 @@
+FOUNDATION-U01|Spanish vowels stay steady; h is normally silent, and ñ is distinct from n.|Reading and spelling a name
+casa~house
+mesa~table
+misa~mass (religious service)
+poco~little
+luna~moon
+hola~hello
+niño~boy
+queso~cheese
+FOUNDATION-U02|Single r and rr between vowels contrast; b and v are generally pronounced alike in Spanish.|Distinguishing similar words
+coro~choir
+corro~I run
+cana~grey hair
+caña~cane
+papa~potato (Latin America)
+papá~dad
+si~if
+sí~yes
+FOUNDATION-U03|Notice printed accents and read signs as short chunks. Numbers are often used without nouns.|Reading a sign or price
+Andén~platform
+Prohibido~prohibited
+Atención~attention / caution
+Información~information
+uno~one
+dos~two
+tres~three
+cuatro~four
+FOUNDATION-U04|Usted is formal in many settings; puede plus infinitive asks for help politely.|Getting help from a stranger
+Buenos días~good morning
+Buenas tardes~good afternoon
+No entiendo.~I do not understand.
+De nada~you are welcome
+¿Habla inglés?~Do you speak English? (formal)
+¿Cómo se dice esto en español?~How do you say this in Spanish?
+Un momento, por favor.~One moment, please.
+Hasta mañana.~See you tomorrow.
+A1-U01|Ser describes identity and origin; vivir en describes residence. Hablar is regular in the present tense.|Meeting someone at an event
+Soy india.~I am Indian (female speaker).
+Soy analista.~I am an analyst.
+Hablo inglés.~I speak English.
+Aprendo español.~I am learning Spanish.
+Soy nueva aquí.~I am new here (female speaker).
+¿De dónde viene?~Where do you come from? (formal)
+Vengo de Goa.~I come from Goa.
+Es un placer conocerle.~It is a pleasure to meet you (formal).
+A1-U02|Adjectives often agree with the noun; tengo means I have. Mi and mis agree in number.|Introducing family members
+Este es mi padre.~This is my father.
+Esta es mi madre.~This is my mother.
+Tengo un hermano.~I have a brother.
+Tengo una hermana.~I have a sister.
+Mis padres viven en Goa.~My parents live in Goa.
+Ella es alta.~She is tall.
+Él es amable.~He is kind.
+Vivimos juntos.~We live together.
+A1-U03|Reflexive me levanto means I get up; clock times use a las except singular a la una.|Describing your weekday
+Me levanto a las siete.~I get up at seven.
+Desayuno en casa.~I have breakfast at home.
+Trabajo por la mañana.~I work in the morning.
+Vuelvo a casa a las seis.~I return home at six.
+¿Cuándo empiezas?~When do you start? (informal)
+Comemos al mediodía.~We eat at noon.
+Hago la compra.~I do the shopping.
+Por la noche estudio español.~At night I study Spanish.
+A1-U04|Quisiera is a polite request; un/una agree with noun gender. No plus verb negates a sentence.|Ordering food
+Quisiera un café.~I would like a coffee.
+Quiero una ensalada.~I want a salad.
+¿Tiene agua?~Do you have water? (formal)
+¿Cuánto cuesta?~How much does it cost?
+La cuenta, por favor.~The bill, please.
+¿Puedo pagar con tarjeta?~Can I pay by card?
+Es demasiado caro.~It is too expensive.
+No como carne.~I do not eat meat.
+A1-U05|Dónde asks where; estar describes location. Siga and gire are formal commands.|Navigating a new city
+¿Dónde está la estación?~Where is the station?
+Siga recto.~Go straight ahead. (formal)
+Gire a la izquierda.~Turn left. (formal)
+Un billete para Madrid, por favor.~One ticket to Madrid, please. (Spain)
+¿A qué hora sale el tren?~What time does the train leave?
+El autobús llega a las ocho.~The bus arrives at eight.
+Voy en metro.~I travel by metro.
+¿Está lejos?~Is it far?
+A1-U06|Tener describes possession or appointments; hay expresses there is/are. Use usted in formal work exchanges.|Arranging a work meeting
+Tengo una cita hoy.~I have an appointment today.
+Tengo que trabajar mañana.~I have to work tomorrow.
+¿Dónde está la oficina?~Where is the office?
+La reunión empieza a las nueve.~The meeting starts at nine.
+¿Puede ayudarme?~Can you help me? (formal)
+Llego tarde.~I am arriving late.
+Le envío un correo.~I am sending you an email (formal).
+Gracias por su ayuda.~Thank you for your help (formal).
+A1-U07|Me gusta takes a singular noun or infinitive; me gustan takes a plural noun. Hay means there is/are.|Discussing an apartment
+Mi piso es pequeño.~My apartment is small (Spain).
+Hay dos habitaciones.~There are two rooms.
+La cocina está a la derecha.~The kitchen is on the right.
+Me gusta cocinar.~I like cooking.
+Me gustan las plantas.~I like plants.
+No me gusta el ruido.~I do not like noise.
+¿Tiene balcón?~Does it have a balcony?
+Vivo cerca del centro.~I live near the centre.
+A1-U08|Ir a plus infinitive expresses planned future; ¿quieres? is informal.|Making weekend plans
+¿Qué haces el sábado?~What are you doing on Saturday?
+¿Quieres venir?~Do you want to come?
+Vamos a ir al cine.~We are going to go to the cinema.
+Me gusta pasear.~I like going for walks.
+¡Buena idea!~Good idea!
+No puedo venir.~I cannot come.
+¿Quedamos a las tres?~Shall we meet at three? (Spain)
+¡Hasta mañana!~See you tomorrow!

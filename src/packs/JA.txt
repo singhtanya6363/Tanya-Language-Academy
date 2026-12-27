@@ -1,0 +1,223 @@
+FOUNDATION-U01|Each kana represents a mora. Practice the first rows by reading simple words; the vowel sounds remain steady.|Reading a kana label
+あさ~morning
+あお~blue
+いえ~house
+うえ~above
+かさ~umbrella
+すし~sushi
+しお~salt
+そら~sky
+FOUNDATION-U02|The H, M, Y, R and W rows complete most basic hiragana; ん is its own mora. を is usually pronounced o as a particle.|Reading a hiragana chart
+ま~ma
+み~mi
+む~mu
+め~me
+も~mo
+や~ya
+ゆ~yu
+よ~yo
+ら~ra
+り~ri
+る~ru
+れ~re
+ろ~ro
+わ~wa
+を~wo (particle pronounced o)
+ん~n (moraic nasal)
+FOUNDATION-U03|Dakuten changes consonants; handakuten changes H to P. Small ゃゅょ combine with an i-row kana; small っ marks a pause/doubled consonant.|Reading a familiar loan or native word
+が~ga
+ぎ~gi
+ぐ~gu
+げ~ge
+ご~go
+ざ~za
+じ~ji
+ず~zu
+ぜ~ze
+ぞ~zo
+だ~da
+ぢ~ji (rare kana)
+づ~zu (rare kana)
+で~de
+ど~do
+ば~ba
+び~bi
+ぶ~bu
+べ~be
+ぼ~bo
+ぱ~pa
+ぴ~pi
+ぷ~pu
+ぺ~pe
+ぽ~po
+きゃ~kya
+しゅ~shu
+ちょ~cho
+がっこう~school
+きって~postage stamp
+FOUNDATION-U04|Katakana is often used for loans and foreign names. Distinguish small differences in stroke direction.|Recognising katakana on a café menu
+ア~a
+イ~i
+ウ~u
+エ~e
+オ~o
+カ~ka
+キ~ki
+ク~ku
+ケ~ke
+コ~ko
+サ~sa
+シ~shi
+ス~su
+セ~se
+ソ~so
+タ~ta
+チ~chi
+ツ~tsu
+テ~te
+ト~to
+ナ~na
+ニ~ni
+ヌ~nu
+ネ~ne
+ノ~no
+FOUNDATION-U05|Katakana ー extends the previous vowel. Small ッ marks a doubled consonant. Read common loan words in chunks.|Reading a shop or transport label
+ハ~ha
+ヒ~hi
+フ~fu
+ヘ~he
+ホ~ho
+マ~ma
+ミ~mi
+ム~mu
+メ~me
+モ~mo
+ヤ~ya
+ユ~yu
+ヨ~yo
+ラ~ra
+リ~ri
+ル~ru
+レ~re
+ロ~ro
+ワ~wa
+ヲ~wo
+ン~n
+バス~bus
+タクシー~taxi
+コーヒー~coffee
+ホテル~hotel
+コンビニ~convenience store
+スーパー~supermarket
+チケット~ticket
+FOUNDATION-U06|Kanji represent meanings and have different readings in different words. Learn them as words, not one fixed pronunciation.|Understanding a simple sign
+一~one (いち)
+二~two (に)
+三~three (さん)
+四~four (よん)
+五~five (ご)
+六~six (ろく)
+七~seven (なな)
+八~eight (はち)
+九~nine (きゅう)
+十~ten (じゅう)
+人~person (ひと)
+山~mountain (やま)
+川~river (かわ)
+水~water (みず)
+火~fire (ひ)
+日~day / sun (ひ)
+月~moon (つき)
+木~tree (き)
+出口~exit (でぐち)
+入口~entrance (いりぐち)
+FOUNDATION-U07|Japanese long vowels and doubled consonants can change meaning. Use a Japanese IME to type kana, then convert only when appropriate.|Reading and typing contrasting words
+おばさん~aunt / middle-aged woman (obasan)
+おばあさん~grandmother / elderly woman (obaasan)
+おじさん~uncle / middle-aged man (ojisan)
+おじいさん~grandfather / elderly man (ojiisan)
+さか~slope (saka)
+さっか~writer (sakka)
+ゆき~snow (yuki)
+ゆうき~courage (yuuki)
+FOUNDATION-U08|Polite Japanese frequently uses set expressions. Use すみません to get attention and ask for repetition politely.|Requesting clarification in Japanese
+おはようございます~Good morning (polite)
+こんばんは~Good evening
+ありがとうございます~Thank you (polite)
+すみません~Excuse me / sorry
+もういちどおねがいします~Once more, please
+ゆっくりおねがいします~Slowly, please
+わかりません~I do not understand
+またあした~See you tomorrow
+N5-U01|は marks a topic and is pronounced wa as a particle. です is a polite ending; か forms a question.|Meeting a colleague
+インドからきました~I came from India
+ゴアにすんでいます~I live in Goa
+がくせいです~I am a student
+かいしゃいんです~I am a company employee
+おなまえはなんですか~What is your name?
+どこからきましたか~Where did you come from?
+えいごをはなします~I speak English
+にほんごをべんきょうしています~I am studying Japanese
+N5-U02|Use own-family terms like ちち and はは when speaking about your family to outsiders. あります is for inanimate things; います for people/animals.|Describing your home
+ちちです~This is my father
+ははです~This is my mother
+あにがいます~I have an older brother
+いもうとがいます~I have a younger sister
+いえはちいさいです~My house is small
+へやにいすがあります~There is a chair in the room
+ねこがいます~There is a cat
+かぞくとすんでいます~I live with my family
+N5-U03|Polite verbs end in ます; を marks an object and に marks specific clock times.|Explaining your daily routine
+しちじにおきます~I get up at seven
+あさごはんをたべます~I eat breakfast
+バスでいきます~I go by bus
+ごじまでしごとをします~I work until five
+なんじにおきますか~What time do you get up?
+ひるごはんをたべます~I eat lunch
+うちにかえります~I return home
+まいにちべんきょうします~I study every day
+N5-U04|ください makes a request for an item. いくら asks the price. ません is polite negative.|Ordering at a café
+コーヒーをください~Coffee, please
+みずをください~Water, please
+これをください~This one, please
+いくらですか~How much is it?
+おかいけいをおねがいします~The bill, please
+カードでいいですか~Is card payment okay?
+たかいです~It is expensive
+にくをたべません~I do not eat meat
+N5-U05|どこ asks where, で marks means of transport, and へ marks direction (pronounced e).|Finding your train
+えきはどこですか~Where is the station?
+まっすぐいってください~Go straight, please
+ひだりにまがってください~Turn left, please
+とうきょうまでのきっぷをください~A ticket to Tokyo, please
+でんしゃはなんじですか~What time is the train?
+バスははちじにきます~The bus comes at eight
+ちかてつでいきます~I go by subway
+とおいですか~Is it far?
+N5-U06|ませんか is a polite invitation; ましょう suggests doing something together. たい expresses a desire.|Making plans with a friend
+どようびにあいませんか~Shall we meet on Saturday?
+いっしょにいきませんか~Would you like to go together?
+えいがをみましょう~Let's watch a film
+こうえんにいきたいです~I want to go to the park
+いいですね~That sounds good
+きょうはいそがしいです~I am busy today
+さんじにあいましょう~Let's meet at three
+またあした~See you tomorrow
+N5-U07|Use です and ます at work. てください makes a polite request; から can state a starting time.|Arranging an appointment
+きょうはよていがあります~I have plans today
+あしたはしごとです~I have work tomorrow
+かいぎはなんじですか~What time is the meeting?
+くじからです~It starts at nine
+てつだってください~Please help me
+おくれてすみません~Sorry I am late
+メールをおくります~I will send an email
+ありがとうございます~Thank you very much
+N5-U08|Combine established question words and particles in short exchanges. Read common kanji in context.|Handling everyday situations
+今日は月曜日です~Today is Monday (きょうはげつようびです)
+駅はどこですか~Where is the station? (えきはどこですか)
+水をください~Water, please (みずをください)
+本を読みます~I read a book (ほんをよみます)
+毎日日本語を勉強します~I study Japanese every day (まいにちにほんごをべんきょうします)
+何時に来ますか~What time will you come? (なんじにきますか)
+明日は仕事です~I have work tomorrow (あしたはしごとです)
+一人で行きます~I will go alone (ひとりでいきます)

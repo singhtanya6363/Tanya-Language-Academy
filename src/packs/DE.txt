@@ -1,0 +1,108 @@
+FOUNDATION-U01|German letter names differ from English; ch and sch are letter combinations, while ä, ö, ü and ß require attention.|Spelling a name on a call
+Ä~A with umlaut; similar to open e
+Ö~O with umlaut; rounded front vowel
+Ü~U with umlaut; rounded front vowel
+ß~Eszett; sharp s
+J~German letter J (yot)
+W~German letter W (veh)
+Z~German letter Z (tsett)
+V~German letter V (fow)
+FOUNDATION-U02|Listen for vowel length and consonant contrasts. German ei sounds like English eye, ie is usually long ee.|Listening to a short announcement
+Stadt~city
+Staat~state
+bitten~to ask
+bieten~to offer
+Wein~wine
+Wien~Vienna
+Schule~school
+Schuhe~shoes
+FOUNDATION-U03|German nouns are capitalized. Short public signs often omit articles and verbs.|Finding the correct entrance
+Eingang~entrance
+Ausgang~exit
+Geöffnet~open
+Geschlossen~closed
+Notausgang~emergency exit
+Aufzug~lift
+Nur Personal~staff only
+Bitte warten~please wait
+FOUNDATION-U04|Use Sie with unfamiliar adults in formal situations; bitte can mean please or you're welcome.|Asking for clarification
+Entschuldigung~excuse me
+Danke schön~thank you very much
+Wie bitte?~pardon?
+Auf Wiedersehen~goodbye
+Sprechen Sie Englisch?~Do you speak English? (formal)
+Ich verstehe nicht.~I do not understand.
+Bitte etwas langsamer.~A little more slowly, please.
+Können Sie das wiederholen?~Can you repeat that? (formal)
+A1-U01|Ich bin describes identity and Ich komme aus introduces origin. The verb comes second in a statement.|Introducing yourself at an event
+Ich bin neu hier.~I am new here.
+Ich komme aus Indien.~I come from India.
+Ich wohne in Goa.~I live in Goa.
+Ich lerne Deutsch.~I am learning German.
+Woher kommen Sie?~Where are you from? (formal)
+Wo wohnen Sie?~Where do you live? (formal)
+Ich arbeite als Analystin.~I work as a female analyst.
+Ich spreche Englisch.~I speak English.
+A1-U02|Use haben for possession and ist for a singular field. German phone numbers may be read digit by digit.|Completing a registration form
+Geburtsdatum~date of birth
+Postleitzahl~postal code
+Wohnort~place of residence
+Unterschrift~signature
+Wie ist Ihre Telefonnummer?~What is your phone number? (formal)
+Meine Adresse ist neu.~My address is new.
+Ich habe keine deutsche Telefonnummer.~I do not have a German phone number.
+Wo muss ich unterschreiben?~Where must I sign?
+A1-U03|Mein changes for gender: mein Vater, meine Mutter; ein/eine follows a similar pattern.|Describing your home
+Das ist mein Vater.~This is my father.
+Das ist meine Mutter.~This is my mother.
+Ich habe einen Bruder.~I have a brother.
+Ich habe eine Schwester.~I have a sister.
+Meine Wohnung ist klein.~My apartment is small.
+Das Zimmer ist hell.~The room is bright.
+Wir wohnen zusammen.~We live together.
+Die Küche ist neben dem Bad.~The kitchen is next to the bathroom.
+A1-U04|Present tense verbs agree with the subject. In separable verbs, the prefix goes at the end of a main clause.|Explaining your morning routine
+Ich stehe um sieben Uhr auf.~I get up at seven.
+Ich frühstücke zu Hause.~I have breakfast at home.
+Ich fahre mit dem Bus.~I travel by bus.
+Ich arbeite bis fünf Uhr.~I work until five.
+Wann fängst du an?~When do you start? (informal)
+Wir essen um zwölf Uhr.~We eat at twelve.
+Ich kaufe nach der Arbeit ein.~I shop after work.
+Abends lerne ich Deutsch.~In the evenings I study German.
+A1-U05|Ich möchte is a polite request; the accusative masculine article changes ein to einen.|Ordering lunch
+Ich möchte einen Kaffee.~I would like a coffee.
+Ich nehme eine Suppe.~I'll have a soup.
+Haben Sie Wasser?~Do you have water? (formal)
+Was kostet das?~How much does that cost?
+Die Rechnung, bitte.~The bill, please.
+Kann ich mit Karte zahlen?~Can I pay by card?
+Das ist zu teuer.~That is too expensive.
+Ich esse kein Fleisch.~I do not eat meat.
+A1-U06|Wo asks about location; wohin asks about direction. Mit takes dative; nach is common with cities.|Finding your train
+Wo ist der Bahnhof?~Where is the station?
+Gehen Sie geradeaus.~Go straight ahead. (formal)
+Biegen Sie links ab.~Turn left. (formal)
+Eine Fahrkarte nach Berlin, bitte.~One ticket to Berlin, please.
+Wann fährt der Zug?~When does the train leave?
+Der Bus kommt um acht Uhr.~The bus comes at eight.
+Ich fahre mit der U-Bahn.~I travel by underground.
+Ist das weit?~Is that far?
+A1-U07|Modal verbs place the other verb at the end: ich muss arbeiten. Am precedes weekdays.|Making an appointment at work
+Ich habe heute einen Termin.~I have an appointment today.
+Ich muss morgen arbeiten.~I have to work tomorrow.
+Wann beginnt die Besprechung?~When does the meeting start?
+Am Montag habe ich Zeit.~I have time on Monday.
+Können wir telefonieren?~Can we speak on the phone?
+Ich bin zehn Minuten zu spät.~I am ten minutes late.
+Bitte schicken Sie mir eine E-Mail.~Please send me an email.
+Der Termin ist um zwei Uhr.~The appointment is at two.
+A1-U08|Möchtest du invites a friend; wir können suggests a shared plan. Use gern for enjoyable activities.|Arranging a weekend outing
+Was machst du am Samstag?~What are you doing on Saturday?
+Möchtest du mitkommen?~Would you like to come along?
+Wir können ins Kino gehen.~We can go to the cinema.
+Ich gehe gern spazieren.~I like going for walks.
+Das klingt gut.~That sounds good.
+Leider habe ich keine Zeit.~Unfortunately I have no time.
+Treffen wir uns um drei?~Shall we meet at three?
+Bis morgen!~See you tomorrow!

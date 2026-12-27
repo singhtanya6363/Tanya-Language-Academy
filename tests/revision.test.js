@@ -12,7 +12,7 @@ test('revision selects completed lessons in the chosen time period',()=>{
 });
 test('quiz covers eligible lessons and includes both recognition and recall',()=>{
  const a=ls.flatMap(l=>at(l,1));const q=buildRevision(ls,a,'weekly',now);
- assert.equal(q.length,10);assert.equal(new Set(q.slice(0,7).map(x=>x.lesson.id)).size,7);
+ assert.equal(q.length,10);assert.equal(new Set(q.map(x=>x.lesson.id)).size,10);
  assert.ok(q.some(x=>x.mode==='review'));assert.ok(q.some(x=>x.mode==='recognition'));
  assert.deepEqual(buildRevision(ls,[],'overall',now),[]);
 });

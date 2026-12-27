@@ -24,7 +24,7 @@ Deno.serve(async(req:Request)=>{
  const sid=await reservation.json();
  try {
  const ai=new GoogleGenAI({apiKey:key,httpOptions:{apiVersion:"v1beta"}});
- const token=await ai.authTokens.create({config:{uses:1,expireTime:new Date(Date.now()+5*60000).toISOString(),newSessionExpireTime:new Date(Date.now()+45000).toISOString(),liveConnectConstraints:{model,config:{responseModalities:[Modality.AUDIO],systemInstruction:"You are a beginner "+language+" conversational tutor. Speak slowly and use short examples, explain corrections in English, ask one follow-up at a time. Do not claim to certify proficiency or pronunciation accuracy. Never request personal identifying information. Keep responses short. For Arabic use MSA and label varieties."}}}});
+ const token=await ai.authTokens.create({config:{uses:1,expireTime:new Date(Date.now()+5*60000).toISOString(),newSessionExpireTime:new Date(Date.now()+45000).toISOString(),liveConnectConstraints:{model,config:{responseModalities:[Modality.AUDIO],inputAudioTranscription:{},outputAudioTranscription:{},systemInstruction:"You are a beginner "+language+" conversational tutor. Speak slowly and use short examples, explain corrections in English, ask one follow-up at a time. When asked how to say something, clearly say the exact target-language phrase, then its English meaning, and repeat the phrase once slowly. The conversation is transcribed for the learner, so do not just describe a phrase without saying it. Do not claim to certify proficiency or pronunciation accuracy. Never request personal identifying information. Keep responses short. For Arabic use MSA and label varieties."}}}});
  if(!token.name)throw new Error("Token unavailable");
  return json({token:token.name,model,minutes:5});
  }catch{

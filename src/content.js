@@ -1,4 +1,5 @@
 import {starter} from './starter.js';
+import {packs} from './beginner-packs.js';
 export const meta={
  JA:{name:'Japanese',native:'日本語',flag:'🇯🇵',locale:'ja-JP',path:'Foundation → N5–N1',accent:'#df7966'},
  DE:{name:'German',native:'Deutsch',flag:'🇩🇪',locale:'de-DE',path:'Foundation → A1–C2',accent:'#b89539'},
@@ -32,7 +33,22 @@ export const lessons={
 // Preserve lesson IDs so existing progress remains valid. Put foundation work before introductions.
 for (const lang of Object.keys(lessons)) {
   lessons[lang].push(...starter[lang].map(row=>L(...row)));
-  lessons[lang].sort((a,b)=>Number(!a.id.includes('FOUNDATION'))-Number(!b.id.includes('FOUNDATION'))||a.id.localeCompare(b.id));
+  for(const [unit,p] of Object.entries(packs)){
+    if(!unit.startsWith(lang+'-'))continue;
+    const existing=new Set(lessons[lang].map(l=>l.id));
+    const midpoint=Math.ceil(p.items.length/2);
+    for(const [i,b] of p.briefs.entries()){
+      if(existing.has(b.id))continue;
+      const group=i===0?p.items.slice(0,midpoint):i===1?(existing.has(unit+'-L1')?p.items:p.items.slice(midpoint)):p.items;
+      const stage=['Understand','Use','Apply'][i];
+      const goal=i===0?'Recognise key expressions and their meaning.':i===1?'Recall and produce expressions for this situation.':'Use the expressions independently in a changed context.';
+      const contexts=[p.context,p.context+' — recall from memory',p.context+' — listen to a prompt',p.context+' — respond aloud',p.context+' — write a response'];
+      lessons[lang].push(L(b.id,stage+': '+p.title,goal,p.tip,group.map(([target,meaning])=>[target,meaning,'Use the exact expression shown in this lesson.']),contexts));
+    }
+  }
+  const order=['FOUNDATION','N5','N4','N3','N2','N1','POST-N1','A1','A2','B1','B2','C1','C2'];
+  const rank=l=>order.findIndex(v=>l.id.startsWith(lang+'-'+v+'-'));
+  lessons[lang].sort((a,b)=>rank(a)-rank(b)||a.id.localeCompare(b.id));
 }
 export const intervals=[1,3,7,14,30,60,90];
 export function normalise(s){return s.normalize('NFC').toLocaleLowerCase().replace(/[\s\p{P}\u064B-\u065F\u0670]/gu,'');}

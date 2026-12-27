@@ -1,0 +1,126 @@
+FOUNDATION-U01|Arabic reads right to left. Learn the isolated letters, then notice how their dots and stems distinguish them.|Recognizing letters on a name card
+ن~nūn (n)
+ي~yāʾ (y / long ī)
+م~mīm (m)
+ل~lām (l)
+ر~rāʾ (r)
+ز~zāy (z)
+و~wāw (w / long ū)
+ه~hāʾ (h)
+FOUNDATION-U02|These letters have distinct shapes and sounds. Some do not join to the following letter. Use a qualified speaker for sound contrasts.|Finding a letter in an Arabic label
+س~sīn (s)
+ش~shīn (sh)
+ص~ṣād (emphatic s)
+ض~ḍād (emphatic d)
+ط~ṭāʾ (emphatic t)
+ظ~ẓāʾ (emphatic dh)
+ع~ʿayn (pharyngeal consonant)
+غ~ghayn (gh)
+FOUNDATION-U03|Short vowel marks change the reading; long vowels use alif, wāw or yāʾ. Shadda doubles a consonant.|Reading a vowel-marked word
+مَ~ma
+مِ~mi
+مُ~mu
+مْ~m without a vowel
+بَا~bā (long a)
+بِي~bī (long i)
+بُو~bū (long u)
+بَّ~bba (doubled b with a)
+FOUNDATION-U04|Compare plain, emphatic and throat sounds without forcing the voice. These are letter names, not English equivalents.|Recognising unfamiliar speech sounds
+ك~kāf (k)
+ق~qāf (MSA q)
+ف~fāʾ (f)
+ح~ḥāʾ (breathy throat h)
+خ~khāʾ (kh)
+د~dāl (d)
+ذ~dhāl (th as in this)
+ء~hamza (glottal stop)
+FOUNDATION-U05|Look for familiar letters inside connected words. The definite article ال often appears before a noun.|Reading a simple word label
+باب~door
+بيت~house
+كتاب~book
+قلم~pen
+ماء~water
+شاي~tea
+مكتب~office
+مدرسة~school
+FOUNDATION-U06|These are MSA or broadly shared polite expressions. Some spoken dialects use different forms.|Clarifying a conversation politely
+صباح الخير~good morning
+مساء الخير~good evening
+من فضلك~please (written without gender vowels)
+لا أفهم~I do not understand
+هل تتكلم الإنجليزية؟~Do you speak English? (to a man)
+تكلم ببطء من فضلك~Speak slowly, please (to a man)
+أعد من فضلك~Repeat, please (to a man)
+إلى اللقاء~see you later
+A1-U01|In present-tense identity statements Arabic normally has no separate equivalent of am/is. أنا is I.|Introducing yourself
+أنا هندية~I am Indian (female speaker)
+أنا محللة بيانات~I am a data analyst (female speaker)
+أتكلم الإنجليزية~I speak English
+أتعلم العربية~I am learning Arabic
+أنا جديدة هنا~I am new here (female speaker)
+أين تسكن؟~Where do you live? (to a man)
+أسكن في الهند~I live in India
+سعدت بلقائك~I was pleased to meet you
+A1-U02|The suffix ي often means my. عندي expresses possession; هذا and هذه point out masculine and feminine nouns.|Describing your family
+هذا أبي~This is my father
+هذه أمي~This is my mother
+عندي أخ~I have a brother
+عندي أخت~I have a sister
+هذا بيتي~This is my house
+هذا كتابي~This is my book
+غرفتي صغيرة~My room is small
+نسكن معًا~We live together
+A1-U03|Many present-tense verbs beginning with أ mean I do an action. في can introduce times or places.|Talking about your routine
+أستيقظ في السابعة~I wake up at seven
+أتناول الفطور~I eat breakfast
+أعمل في الصباح~I work in the morning
+أعود إلى البيت مساءً~I return home in the evening
+متى تبدأ العمل؟~When do you start work? (to a man)
+نتناول الغداء ظهرًا~We eat lunch at noon
+أذهب إلى السوق~I go to the market
+أدرس العربية كل يوم~I study Arabic every day
+A1-U04|أريد means I want; هل introduces a yes/no question. Use من فضلك to make requests polite.|Ordering food
+أريد قهوة~I want a coffee
+أريد كوبًا من الماء~I want a glass of water
+هل عندكم شاي؟~Do you have tea? (plural)
+كم السعر؟~What is the price?
+الحساب من فضلك~The bill, please
+هل يمكنني الدفع بالبطاقة؟~Can I pay by card?
+هذا غالٍ جدًا~This is very expensive
+لا آكل اللحم~I do not eat meat
+A1-U05|أين asks where. إلى marks movement toward a place. Imperatives below address one male listener.|Finding your bus
+أين المحطة؟~Where is the station?
+اذهب إلى الأمام~Go straight ahead (to a man)
+انعطف يسارًا~Turn left (to a man)
+تذكرة إلى دبي من فضلك~One ticket to Dubai, please
+متى تصل الحافلة؟~When does the bus arrive?
+القطار في الثامنة~The train is at eight
+أذهب بالحافلة~I go by bus
+هل المكان بعيد؟~Is the place far?
+A1-U06|عندي can express having an appointment; يجب أن plus verb expresses obligation.|Starting a workday
+عندي موعد اليوم~I have an appointment today
+يجب أن أعمل غدًا~I have to work tomorrow
+أين المكتب؟~Where is the office?
+يبدأ الاجتماع في التاسعة~The meeting starts at nine
+هل يمكنك مساعدتي؟~Can you help me?
+أنا متأخرة~I am late (female speaker)
+سأرسل بريدًا إلكترونيًا~I will send an email
+شكرًا على مساعدتك~Thank you for your help
+A1-U07|في marks location; هناك means there is/are. Adjectives follow nouns and usually agree in gender.|Discussing a home
+شقتي صغيرة~My apartment is small
+هناك غرفتان~There are two rooms
+المطبخ على اليمين~The kitchen is on the right
+الحمام هنا~The bathroom is here
+عندي موعد غدًا~I have an appointment tomorrow
+أين العيادة؟~Where is the clinic?
+في أي ساعة؟~At what time?
+الموعد في العاشرة~The appointment is at ten
+A1-U08|سـ can express future plans; هل تريد أن addresses a male listener. لا أستطيع means I cannot.|Making weekend plans
+ماذا ستفعل يوم السبت؟~What will you do on Saturday? (to a man)
+هل تريد أن تأتي؟~Do you want to come? (to a man)
+سنذهب إلى السوق~We will go to the market
+أحب المشي~I like walking
+فكرة جيدة~Good idea
+لا أستطيع الحضور~I cannot attend
+هل نلتقي في الثالثة؟~Shall we meet at three?
+أراك غدًا~See you tomorrow
